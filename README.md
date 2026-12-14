@@ -10,6 +10,10 @@ Proyecto Integrador de la asignatura **Lógica de Programación**, Universidad I
 
 13 de diciembre de 2026
 
+## Video demostrativo
+
+https://youtu.be/foTffzlvR-0
+
 ## Objetivo del sistema
 
 Generar contraseñas aleatorias y difíciles de adivinar, con la longitud y los tipos de caracteres que elija el usuario, e indicar qué tan fuertes son. Así se evita que las personas usen contraseñas cortas, predecibles o repetidas.
